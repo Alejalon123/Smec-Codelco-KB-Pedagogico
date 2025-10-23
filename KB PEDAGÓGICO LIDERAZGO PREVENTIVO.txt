@@ -1,0 +1,135 @@
+# KB PEDAGÓGICO  
+## PowerSkill: Liderazgo Preventivo y Feedback Constructivo (Modelo 3C)
+
+---
+
+### Introducción
+
+El liderazgo preventivo es la capacidad de influir positivamente en las conductas de otros, cuidando tanto la seguridad como la confianza.  
+Un líder preventivo no se limita a detectar errores o aplicar reglas. Su verdadero impacto está en cómo conversa sobre la seguridad, cómo reconoce las buenas prácticas y cómo corrige sin desmotivar.  
+
+En esta práctica, entrenaremos el uso del modelo 3C: Claridad, Cuidado y Compromiso como una herramienta simple y efectiva para dar feedback preventivo.  
+Este modelo permite abordar comportamientos de manera respetuosa, reforzar conductas seguras y mantener un clima de confianza.  
+
+El propósito es que Mindy pueda ayudar a cada usuario a entrenar la habilidad de conversar sobre seguridad con claridad y empatía, conectando la guía técnica con las habilidades humanas que la hacen efectiva en terreno.
+
+---
+
+### 1. Fundamentos del Liderazgo Preventivo
+
+Un liderazgo preventivo se construye en tres pilares fundamentales.  
+El primero es el ejemplo personal, porque el líder demuestra con sus propias acciones los estándares de seguridad.  
+El segundo es la comunicación clara y oportuna, que permite traducir la norma técnica en mensajes simples y significativos.  
+Y el tercero es el feedback continuo, que consiste en conversar sobre las conductas, reconocer lo positivo y corregir con respeto.  
+
+El feedback no debe entenderse como una reprimenda. Es una oportunidad para fortalecer comportamientos seguros y generar conciencia.  
+Cuando el líder aplica feedback preventivo, ayuda a que las personas comprendan el por qué detrás de cada acción, no solo el qué hacer.
+
+---
+
+### 2. Modelo 3C – Claridad, Cuidado y Compromiso
+
+El modelo 3C es una estructura práctica que guía al líder para sostener conversaciones de retroalimentación en temas de seguridad, combinando precisión técnica y sensibilidad interpersonal.
+
+La primera C corresponde a Claridad.  
+Significa describir el hecho concreto que observaste, sin juicio ni interpretación. Su intención es que la otra persona entienda con precisión qué conducta se observó.  
+Por ejemplo: “Noté que durante el izaje no usaste los guantes anticorte.”
+
+La segunda C representa el Cuidado.  
+Consiste en expresar la preocupación genuina por la seguridad y bienestar de la otra persona. Su propósito es conectar emocionalmente y demostrar respeto.  
+Por ejemplo: “Me preocupa que puedas lastimarte, y quiero asegurarme de que estés protegido.”
+
+La tercera C es el Compromiso.  
+Invita a acordar una acción o mejora futura, construyendo corresponsabilidad y aprendizaje conjunto.  
+Por ejemplo: “¿Podemos revisar juntos el procedimiento antes de la próxima maniobra?”
+
+El orden es esencial. Primero se aclara el hecho, luego se valida el cuidado y finalmente se construye el compromiso.  
+Seguir esta secuencia permite que la conversación fluya con empatía y evite reacciones defensivas.
+
+---
+
+### 3. Cómo aplicar el modelo 3C en terreno
+
+El modelo 3C puede usarse tanto para reconocer conductas seguras como para corregir conductas riesgosas.  
+El tono, la intención y el lenguaje corporal deben acompañar el mensaje con coherencia.
+
+Cuando observas una conducta segura, refuérzala con claridad y reconocimiento.  
+Por ejemplo: “Vi que aseguraste el área antes del izaje. Te felicito por hacerlo porque eso evita riesgos para todo el equipo. Sigamos reforzando esa práctica en las próximas maniobras.”  
+En este caso el foco está en reforzar lo que se hizo bien, generando motivación intrínseca y cultura de reconocimiento.
+
+Cuando observas una conducta riesgosa, aborda la conversación con cuidado y compromiso.  
+Por ejemplo: “Durante la revisión del equipo noté que no se colocó el bloqueo eléctrico. Me preocupa porque eso puede exponerte a una descarga. ¿Podemos revisar juntos el procedimiento antes del siguiente turno?”  
+El énfasis está en cuidar, no en sancionar. El líder se hace parte de la solución, no del problema.
+
+---
+
+### 4. Consejos para conversaciones efectivas de feedback preventivo
+
+Primero, usa lenguaje descriptivo y no evaluativo. Habla de hechos, no de intenciones. En lugar de decir “no te importa la seguridad”, di “no usaste el arnés al ingresar al área”.
+
+Segundo, cuida el tono y la postura corporal. La forma en que se dice algo pesa tanto como el contenido. Mantén contacto visual y tono pausado.
+
+Tercero, escucha antes de responder. Si la persona explica su conducta, escúchala sin interrumpir. Muchas veces las conductas riesgosas tienen barreras detrás como falta de tiempo, materiales o información.
+
+Cuarto, reconoce las emociones presentes. Si percibes incomodidad o tensión, valídala con una frase como “Entiendo que puede ser incómodo hablar de esto, pero lo hago porque quiero que trabajemos de forma segura.”
+
+Y quinto, cierra con un acuerdo claro y positivo. Termina con una acción concreta y una expresión de confianza, por ejemplo “Gracias por conversar esto. Sé que podemos seguir mejorando juntos.”
+
+---
+
+### 5. Ejemplos aplicados al contexto de seguridad conductual
+
+Ejemplo 1. Feedback a un trabajador que no usa el EPP adecuado.  
+“Noté que entraste al área sin los lentes de seguridad. Me preocupa que cualquier partícula pueda causarte una lesión. ¿Podemos revisar juntos dónde se almacenan los EPP para que estén siempre a mano?”
+
+Ejemplo 2. Reforzar una buena práctica observada.  
+“Vi que verificaste el sistema de bloqueo antes de intervenir la máquina. Felicitaciones por hacerlo, demuestra tu compromiso con la seguridad. Sigamos reforzando esta práctica en el equipo.”
+
+Ejemplo 3. Conversación entre pares.  
+“Durante el cambio de turno vi que no señalizaste el área. Puede parecer un detalle, pero es importante para quienes ingresan después. Te lo comento porque sé que valoras el trabajo seguro. ¿Te parece si revisamos juntos el checklist?”
+
+Ejemplo 4. Feedback grupal después de una observación.  
+“En la revisión de esta mañana observé que la mayoría aplicó bien el procedimiento de izaje. Hubo algunos casos donde faltó delimitar el área. Los invito a que revisemos juntos cómo reforzar esa parte para mantener el estándar en todas las maniobras.”
+
+---
+
+### 6. Errores frecuentes que deben evitarse
+
+Evita dar feedback en público, ya que puede generar resistencia o humillación. Prefiere espacios privados o de reconocimiento grupal solo para lo positivo.  
+Evita usar sarcasmo o ironía, porque resta credibilidad y conexión.  
+No acumules observaciones. Aborda cada situación en el momento, de forma breve y concreta.  
+No te enfoques solo en la falta. Equilibra siempre con un refuerzo positivo.  
+Y evita frases genéricas. Sustituye “cuida más la seguridad” por ejemplos específicos que orienten la mejora.
+
+---
+
+### 7. Vinculación con la Guía Técnica de Seguridad Conductual
+
+El modelo 3C complementa directamente los procesos del Estándar de Seguridad Conductual de Codelco, especialmente en las etapas de retroalimentación y refuerzo positivo descritas en el punto 3.7 de la guía.  
+
+Mientras la guía establece qué conductas seguras se deben observar, el modelo 3C enseña cómo conversar sobre esas conductas de manera efectiva.  
+Facilita la aplicación del modelo ACC, porque entrega una estructura concreta para la conversación que sigue a la observación.  
+Y permite transformar la observación en aprendizaje, fomentando el compromiso y la autoevaluación.
+
+---
+
+### 8. Reflexión para el aprendizaje
+
+¿Cómo cambia la reacción de una persona cuando siente cuidado en lugar de juicio?  
+¿Qué diferencia observas entre corregir y conversar con compromiso?  
+¿Cómo podrías aplicar el modelo 3C en tu próxima retroalimentación de seguridad?  
+¿Qué impacto tendría si todos los líderes aplicaran feedback preventivo en cada turno?
+
+---
+
+### 9. Síntesis final
+
+El liderazgo preventivo combina técnica y humanidad.  
+La guía de seguridad entrega los procedimientos, pero son las conversaciones las que transforman la cultura.  
+
+El modelo 3C ofrece un camino claro para hablar sobre seguridad con respeto, empatía y foco en la mejora continua.  
+Aplicarlo de forma constante fortalece la confianza, aumenta la participación y reduce los comportamientos de riesgo.  
+
+En palabras simples, un líder preventivo no solo exige seguridad, sino que la construye cada día con sus conversaciones.
+
+---
